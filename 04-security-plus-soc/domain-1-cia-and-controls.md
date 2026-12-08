@@ -1,4 +1,4 @@
-## CIA Traid
+## CIA Triad
 - Confidentiality = prevent the data from unauthorize access
 - Integrity = prevent the data from unauthorized change
 - Availability = make sure the data can be access all the time by authorized person
@@ -32,7 +32,7 @@ use hardware, software and technology to protect computer system, network and in
 | Deterrent | Splash Screen | display warning message to reminds users that the system is protected and monitored |
 | Detective | System logs | records system activities to help identify the suspicious activities |
 | Corrective | Backup recovery | restore lost or damaged data from backup |
-| Compensation | Block instead of patch | blocks access to vulnerable system when security patch cannot be applied immediately to reduce the risk |
+| Compensating | Block instead of patch | blocks access to vulnerable system when security patch cannot be applied immediately to reduce the risk |
 | Directive | file storage policies | provides instruction on how employees should store file securly |
 
 ### Managerial Controls (Management and Policy-based Security)
@@ -45,7 +45,7 @@ security measures related to management decisions, organizational policies, risk
 | Detective | Review login Report | Identity suspicious activities |
 | Corrective | Policy for reporting issues | Established procedures |
 | Compensating | Separation of duties | Divides responsibilities to reduce the risk of fraud/misuse |
-| Directive | Complience policies | Instruct employee to follow legal and organizational requirement  |
+| Directive | Compliance policies | Instruct employee to follow legal and organizational requirement  |
 
 ### Operational Controls (People and Process-based security)
 security measures carried by people
@@ -74,6 +74,6 @@ security measures that protect the actual physical environment
 - Preventive (stop it) = stop security incidents before they happen 
 - Deterrent (Discourage it) = discourage people from attempting security violations
 - Detection (find it) = identity suspicious activities/security incidents
-- Corrextive (fix it) = take action to fix a problem after it happens 
-- Compendsating (replace/provide alternative protection) = provide alternative protection when the primary security control cannot be used/is insufficient
+- Corrective (fix it) = take action to fix a problem after it happens 
+- Compensating (replace/provide alternative protection) = provide alternative protection when the primary security control cannot be used/is insufficient
 - Directive (guide people) = tell/guide people on what they should do
