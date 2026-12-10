@@ -77,3 +77,5 @@ security measures that protect the actual physical environment
 - Corrective (fix it) = take action to fix a problem after it happens 
 - Compensating (replace/provide alternative protection) = provide alternative protection when the primary security control cannot be used/is insufficient
 - Directive (guide people) = tell/guide people on what they should do
+
+- Reference : Professor Messer
