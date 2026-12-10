@@ -25,4 +25,4 @@ In large organization, it is important to know exactly which devices are connect
 When the user connect via VPN, not only the username/password but also the device certificate is checked. If a user connects from an external device without a valid certificate, access to the network is denied.
 
 
-- Reference : Professor Messer
+Reference : Professor Messer
