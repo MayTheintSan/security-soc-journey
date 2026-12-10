@@ -78,4 +78,8 @@ security measures that protect the actual physical environment
 - Compensating (replace/provide alternative protection) = provide alternative protection when the primary security control cannot be used/is insufficient
 - Directive (guide people) = tell/guide people on what they should do
 
+
+
+
+
 - Reference : Professor Messer
