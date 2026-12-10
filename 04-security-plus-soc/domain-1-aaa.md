@@ -19,7 +19,7 @@ When the user is trying to login to the internal system by external internet fro
 - AAA server check their authentication and permission and for those who have the right can enter into the system and use the network.
 
 # Device trust and Digital Certificates
-In large organization, it is important to know exactly which devices are connected to the network. But these credentials can be compromised or stolen if an attacker takes over th device. So they use the Digitally signed certificate  instead.
+In large organization, it is important to know exactly which devices are connected to the network. But these credentials can be compromised or stolen if an attacker takes over the device. So they use the Digitally signed certificate  instead.
 - a certificate does not contain a username and password  
 - a Certificate Authority(CA) issues the certificate and signs it with its digital signature
 When the user connect via VPN, not only the username/password but also the device certificate is checked. If a user connects from an external device without a valid certificate, access to the network is denied.
